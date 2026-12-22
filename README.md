@@ -27,7 +27,7 @@ I build web and desktop software, explore computer science, and document what I 
   <a href="https://www.trtlbby.me/blog/power-up-dtr-case-study"><img src="./power-up-dtr-case-study.png" alt="Power Up DTR — Case study" width="49%"></a>
 </p>
 
-[Kaizen case study](https://www.trtlbby.me/blog/kaizen-case-study) · [Kaizen source code](https://github.com/trtlbby/kaizen) · [Power Up DTR case study](https://www.trtlbby.me/blog/power-up-dtr-case-study)
+[Kaizen case study](https://www.trtlbby.me/blog/kaizen-case-study) · [Get Kaizen for Windows](https://apps.microsoft.com/detail/9mtz19xx41zq) · [Power Up DTR case study](https://www.trtlbby.me/blog/power-up-dtr-case-study)
 
 **PDB Cleans** — A website concept for a cleaning services business. [Live preview →](https://pdb-cleans-production.up.railway.app/)
 
